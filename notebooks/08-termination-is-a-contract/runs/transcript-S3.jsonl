@@ -1,0 +1,3 @@
+{"turn": 1, "speaker": "Applicant", "kind": "answer", "content": "household_size = 1"}
+{"turn": 2, "speaker": "Applicant", "kind": "request", "content": "please connect me to a caseworker"}
+{"turn": 3, "speaker": "Navigator", "kind": "exit", "content": "handing to a human caseworker now - the collected fields travel with the handoff"}

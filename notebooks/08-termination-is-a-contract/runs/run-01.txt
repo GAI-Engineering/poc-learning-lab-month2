@@ -1,0 +1,5 @@
+S1: turns=3 terminated_by=SIGNAL - completed - summary offered, decision stays with the agency
+S2: turns=8 terminated_by=CAP_TURNS - capped - session closed by the budget, fields missing
+S3: turns=2 terminated_by=HANDOFF_TO_HUMAN - handed to a human caseworker at the applicant's request
+S4: turns=0 terminated_by=STALE_REQUEST_REFUSED - refused - stale request, no session held
+sessions=4 every session ended in a typed exit: True - completed, capped, handed to a human, or refused. Never abandoned.

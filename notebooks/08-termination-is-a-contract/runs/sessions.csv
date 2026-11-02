@@ -1,0 +1,5 @@
+session,turns,terminated_by,outcome
+S1,3,SIGNAL,"completed - summary offered, decision stays with the agency"
+S2,8,CAP_TURNS,"capped - session closed by the budget, fields missing"
+S3,2,HANDOFF_TO_HUMAN,handed to a human caseworker at the applicant's request
+S4,0,STALE_REQUEST_REFUSED,"refused - stale request, no session held"

@@ -1,0 +1,4 @@
+{"turn": 1, "speaker": "Applicant", "kind": "answer", "content": "household_size = 3"}
+{"turn": 2, "speaker": "Applicant", "kind": "answer", "content": "monthly_income = 2100"}
+{"turn": 3, "speaker": "Applicant", "kind": "answer", "content": "housing_status = renting"}
+{"turn": 4, "speaker": "Navigator", "kind": "signal", "content": "NAVIGATION COMPLETE"}

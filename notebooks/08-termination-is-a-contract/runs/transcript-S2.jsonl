@@ -1,0 +1,14 @@
+{"turn": 1, "speaker": "Applicant", "kind": "answer", "content": "household_size = 2"}
+{"turn": 2, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 3, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 4, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 5, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 6, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 7, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 8, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 9, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 10, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 11, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 12, "speaker": "Applicant", "kind": "message", "content": "can you explain that again?"}
+{"turn": 13, "speaker": "Navigator", "kind": "message", "content": "of course - I still need: housing_status, monthly_income"}
+{"turn": 14, "speaker": "Navigator", "kind": "exit", "content": "turn budget 8 reached with fields ['housing_status', 'monthly_income'] still missing"}
