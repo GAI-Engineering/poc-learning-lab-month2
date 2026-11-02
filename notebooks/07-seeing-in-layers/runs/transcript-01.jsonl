@@ -1,0 +1,14 @@
+{"turn": 1, "speaker": "Layer-1 semantic", "kind": "classes", "content": "container x5; document x3"}
+{"turn": 2, "speaker": "Layer-2 instance", "kind": "count", "content": "8 individual items counted across 3 shelves"}
+{"turn": 3, "speaker": "Layer-2 instance", "kind": "flag", "content": "E6: visible in the scene but NOT in the custody log - officer to verify"}
+{"turn": 4, "speaker": "Layer-2 instance", "kind": "flag", "content": "E9: in the custody log but NOT visible in the scene - officer to verify"}
+{"turn": 5, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E1 evidence box A-114: ON shelf-a, NEXT TO ledger binder"}
+{"turn": 6, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E2 ledger binder: ON shelf-a, NEXT TO evidence box A-114"}
+{"turn": 7, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E3 sealed envelope packet: ON shelf-a, UNDER evidence box A-121"}
+{"turn": 8, "speaker": "Appeal pass", "kind": "re-check", "content": "E3: first reading 0.52 < 0.60 -> second reading 0.81 -> CONFIRMED_ON_APPEAL"}
+{"turn": 9, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E4 evidence box A-121: ON shelf-b, NEXT TO sample jar rack"}
+{"turn": 10, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E5 sample jar rack: ON shelf-b, NEXT TO evidence box A-121"}
+{"turn": 11, "speaker": "Appeal pass", "kind": "re-check", "content": "E5: first reading 0.47 < 0.60 -> second reading 0.44 -> ESCALATED_TO_HUMAN"}
+{"turn": 12, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E6 unlabelled pouch: ON shelf-b, BEHIND sample jar rack"}
+{"turn": 13, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E7 photo sleeve stack: ON shelf-c, NEXT TO intake tray"}
+{"turn": 14, "speaker": "Layer-3 relations", "kind": "scene-graph", "content": "E8 intake tray: ON shelf-c, NEXT TO photo sleeve stack"}

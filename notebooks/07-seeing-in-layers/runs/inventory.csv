@@ -1,0 +1,9 @@
+item,label,shelf,class,first_confidence,final_confidence,appeal,log_status
+E1,evidence box A-114,shelf-a,container,0.88,0.88,ACCEPTED,in log
+E2,ledger binder,shelf-a,document,0.86,0.86,ACCEPTED,in log
+E3,sealed envelope packet,shelf-a,document,0.52,0.81,CONFIRMED_ON_APPEAL,in log
+E4,evidence box A-121,shelf-b,container,0.89,0.89,ACCEPTED,in log
+E5,sample jar rack,shelf-b,container,0.47,0.44,ESCALATED_TO_HUMAN,in log
+E6,unlabelled pouch,shelf-b,container,0.62,0.62,ACCEPTED + LOG MISMATCH,VISUAL ONLY - not in log
+E7,photo sleeve stack,shelf-c,document,0.91,0.91,ACCEPTED,in log
+E8,intake tray,shelf-c,container,0.83,0.83,ACCEPTED,in log
