@@ -1,0 +1,8 @@
+{"turn": 1, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 1"}
+{"turn": 2, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 2"}
+{"turn": 3, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 3"}
+{"turn": 4, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 4"}
+{"turn": 5, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 5"}
+{"turn": 6, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 6"}
+{"turn": 7, "speaker": "Agent", "kind": "reply", "content": "specific reply grounded in turn 7"}
+{"turn": 8, "speaker": "Analyst", "kind": "summary", "content": "context summarised and reset before the limit"}

@@ -1,0 +1,11 @@
+scenario,mode,turns,terminated_by,detection
+signal-mismatch,broken,6,CAP_TURNS,stop phrase never matched - every turn burned to the cap
+signal-mismatch,fixed,1,SIGNAL,stop phrase matched the contract
+context-overflow,broken,14,DEGRADED,"4 generic replies after turn 10 - silent quality loss, no error fired"
+context-overflow,fixed,8,SUMMARY_RESET,"summarised at turn 8, before the 10-turn limit"
+infinite-loop,broken,8,CAP_TURNS,"same exchange repeated - no error, no end, a growing bill"
+infinite-loop,fixed,3,LOOP_BROKEN,repeat detector fired after 2 identical exchanges
+executor-down,broken,6,CAP_TURNS,retried a dead executor until the budget stopped it
+executor-down,fixed,2,EXECUTOR_DOWN,"circuit breaker opened after 2 failures - typed exit, no more retries"
+success-theatre,broken,2,SIGNAL (clean),"ended on signal, in budget - and WRONG: claimed 1050.00, the data rows sum to 1100.00; nothing in the transcript objects"
+success-theatre,fixed,3,THEATRE_DETECTED,external check caught it BEFORE the signal was trusted: claimed 1050.00 vs computed 1100.00 - answer sent back for correction

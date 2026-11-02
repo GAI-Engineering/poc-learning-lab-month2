@@ -1,0 +1,12 @@
+{"turn": 1, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 2, "speaker": "Analyst", "kind": "retry", "content": "retry 1"}
+{"turn": 3, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 4, "speaker": "Analyst", "kind": "retry", "content": "retry 2"}
+{"turn": 5, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 6, "speaker": "Analyst", "kind": "retry", "content": "retry 3"}
+{"turn": 7, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 8, "speaker": "Analyst", "kind": "retry", "content": "retry 4"}
+{"turn": 9, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 10, "speaker": "Analyst", "kind": "retry", "content": "retry 5"}
+{"turn": 11, "speaker": "Executor", "kind": "error", "content": "sandbox unavailable (injected fault)"}
+{"turn": 12, "speaker": "Analyst", "kind": "retry", "content": "retry 6"}

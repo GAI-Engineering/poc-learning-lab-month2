@@ -1,0 +1,11 @@
+signal-mismatch [broken]: turns=6 terminated_by=CAP_TURNS - stop phrase never matched - every turn burned to the cap
+signal-mismatch [fixed]: turns=1 terminated_by=SIGNAL - stop phrase matched the contract
+context-overflow [broken]: turns=14 terminated_by=DEGRADED - 4 generic replies after turn 10 - silent quality loss, no error fired
+context-overflow [fixed]: turns=8 terminated_by=SUMMARY_RESET - summarised at turn 8, before the 10-turn limit
+infinite-loop [broken]: turns=8 terminated_by=CAP_TURNS - same exchange repeated - no error, no end, a growing bill
+infinite-loop [fixed]: turns=3 terminated_by=LOOP_BROKEN - repeat detector fired after 2 identical exchanges
+executor-down [broken]: turns=6 terminated_by=CAP_TURNS - retried a dead executor until the budget stopped it
+executor-down [fixed]: turns=2 terminated_by=EXECUTOR_DOWN - circuit breaker opened after 2 failures - typed exit, no more retries
+success-theatre [broken]: turns=2 terminated_by=SIGNAL (clean) - ended on signal, in budget - and WRONG: claimed 1050.00, the data rows sum to 1100.00; nothing in the transcript objects
+success-theatre [fixed]: turns=3 terminated_by=THEATRE_DETECTED - external check caught it BEFORE the signal was trusted: claimed 1050.00 vs computed 1100.00 - answer sent back for correction
+post-mortem rule: every failure above was found by reading the transcript first, and theatre only by checking outside it
