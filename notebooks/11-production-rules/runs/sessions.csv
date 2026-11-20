@@ -1,0 +1,6 @@
+session,turns,elapsed_s,tokens,cost_units,terminated_by
+R1,4,2.50,1460,0.876,SIGNAL
+R2,2,0.90,510,0.306,SIGNAL
+R3,6,3.50,1960,1.176,SIGNAL
+R4,9,5.40,3150,1.890,CAP_TURNS
+R5,4,2.10,1130,0.678,SIGNAL

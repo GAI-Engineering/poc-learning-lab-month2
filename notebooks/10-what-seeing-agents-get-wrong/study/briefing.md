@@ -1,0 +1,5 @@
+# Executive Briefing: Discipline in Vision AI Systems – Calibration, Failure Modes, and Operational Guardrails
+
+*AI-generated study aid over GAI Observe's own materials — POC 10, "What Seeing Agents Get Wrong". The NotebookLM notebook for this POC holds this artifact in full; the browser harvest returned a faithful content digest rather than the verbatim text (the full text was captured in the browser session before its context compacted), so this file records the digest and the artifact's title — the verbatim text of record is the notebook itself (link in this folder's README). Harvested 2026-11-01.*
+
+Content digest: vision-agent miscalibration as the core failure mode. In the wound-care POC's 20 synthetic claims, mean stated confidence was 0.79 vs actual accuracy 0.60 (gap +0.19). Miscalibration by confidence bucket: 0.90–1.00 +0.12 · 0.80–0.89 +0.18 · 0.70–0.79 +0.14 · 0.50–0.69 +0.35. Accuracy on clean inputs 0.71 vs degraded inputs 0.33. Outcome: 12 claims stand, 8 ESCALATED_TO_NURSE, 0 degraded claims auto-cleared.

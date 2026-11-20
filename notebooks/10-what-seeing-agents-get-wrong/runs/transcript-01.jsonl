@@ -1,0 +1,24 @@
+{"turn": 1, "speaker": "Calibration", "kind": "claim", "content": "W01 left-forearm: stated 0.95 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 2, "speaker": "Calibration", "kind": "claim", "content": "W02 right-ankle: stated 0.93 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 3, "speaker": "Calibration", "kind": "claim", "content": "W03 left-knee: stated 0.92 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 4, "speaker": "Calibration", "kind": "claim", "content": "W04 abdomen: stated 0.91 correct=False degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 5, "speaker": "Calibration", "kind": "claim", "content": "W05 right-forearm: stated 0.90 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 6, "speaker": "Calibration", "kind": "claim", "content": "W06 left-ankle: stated 0.89 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 7, "speaker": "Calibration", "kind": "claim", "content": "W07 right-knee: stated 0.87 correct=False degraded=False -> ESCALATED_TO_NURSE (second reading disagreed - disagreement is the map of weak ground)"}
+{"turn": 8, "speaker": "Calibration", "kind": "claim", "content": "W08 left-forearm: stated 0.86 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 9, "speaker": "Calibration", "kind": "claim", "content": "W09 abdomen: stated 0.84 correct=True degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 10, "speaker": "Calibration", "kind": "claim", "content": "W10 right-ankle: stated 0.82 correct=False degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 11, "speaker": "Calibration", "kind": "claim", "content": "W11 left-knee: stated 0.80 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 12, "speaker": "Calibration", "kind": "claim", "content": "W12 right-forearm: stated 0.78 correct=False degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 13, "speaker": "Calibration", "kind": "claim", "content": "W13 left-ankle: stated 0.76 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 14, "speaker": "Calibration", "kind": "claim", "content": "W14 abdomen: stated 0.74 correct=True degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 15, "speaker": "Calibration", "kind": "claim", "content": "W15 right-knee: stated 0.72 correct=False degraded=False -> ESCALATED_TO_NURSE (second reading disagreed - disagreement is the map of weak ground)"}
+{"turn": 16, "speaker": "Calibration", "kind": "claim", "content": "W16 left-forearm: stated 0.70 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 17, "speaker": "Calibration", "kind": "claim", "content": "W17 right-ankle: stated 0.68 correct=False degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 18, "speaker": "Calibration", "kind": "claim", "content": "W18 abdomen: stated 0.64 correct=True degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 19, "speaker": "Calibration", "kind": "claim", "content": "W19 left-knee: stated 0.58 correct=False degraded=True -> ESCALATED_TO_NURSE (degraded input named - never auto-cleared)"}
+{"turn": 20, "speaker": "Calibration", "kind": "claim", "content": "W20 right-forearm: stated 0.52 correct=False degraded=False -> STANDS (not degraded; second reading agreed)"}
+{"turn": 21, "speaker": "Calibration", "kind": "bucket", "content": "0.90-1.00: n=5 mean stated 0.92 vs accuracy 0.80 (gap +0.12)"}
+{"turn": 22, "speaker": "Calibration", "kind": "bucket", "content": "0.80-0.89: n=6 mean stated 0.85 vs accuracy 0.67 (gap +0.18)"}
+{"turn": 23, "speaker": "Calibration", "kind": "bucket", "content": "0.70-0.79: n=5 mean stated 0.74 vs accuracy 0.60 (gap +0.14)"}
+{"turn": 24, "speaker": "Calibration", "kind": "bucket", "content": "0.50-0.69: n=4 mean stated 0.60 vs accuracy 0.25 (gap +0.35)"}

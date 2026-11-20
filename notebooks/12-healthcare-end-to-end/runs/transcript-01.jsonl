@@ -1,0 +1,21 @@
+{"turn": 1, "speaker": "Extractor", "kind": "field", "content": "L1 patient_ref = PT-001 [evidence: header - \"Patient ref: PT-001\"]"}
+{"turn": 2, "speaker": "Extractor", "kind": "field", "content": "L1 referrer = Dr A. Example, Example Practice [evidence: header - \"Referring clinician: Dr A. Example\"]"}
+{"turn": 3, "speaker": "Extractor", "kind": "field", "content": "L1 specialty_requested = dermatology [evidence: body-1 - \"Please see this patient in dermatology\"]"}
+{"turn": 4, "speaker": "Extractor", "kind": "field", "content": "L1 urgency_as_stated = routine [evidence: body-1 - \"Urgency as stated by the referrer: routine\"]"}
+{"turn": 5, "speaker": "Extractor", "kind": "field", "content": "L1 requested_action = outpatient appointment [evidence: body-2 - \"Requested action: outpatient appointment\"]"}
+{"turn": 6, "speaker": "Matcher", "kind": "proposal", "content": "L1: proposed dermatology at 2026-11-10 09:30 - awaiting human confirm"}
+{"turn": 7, "speaker": "Human staff", "kind": "decision", "content": "L1: CONFIRM -> CONFIRMED_FOR_BOOKING (specialty dermatology, slot 2026-11-10 09:30) - the system books nothing itself"}
+{"turn": 8, "speaker": "Extractor", "kind": "field", "content": "L2 patient_ref = PT-002 [evidence: header - \"Patient ref: PT-002\"]"}
+{"turn": 9, "speaker": "Extractor", "kind": "field", "content": "L2 referrer = Dr B. Example, Example Practice [evidence: header - \"Referring clinician: Dr B. Example\"]"}
+{"turn": 10, "speaker": "Extractor", "kind": "field", "content": "L2 specialty_requested = cardiology [evidence: body-1 - \"Please see this patient in cardiology\"]"}
+{"turn": 11, "speaker": "Extractor", "kind": "field", "content": "L2 urgency_as_stated = routine [evidence: body-1 - \"Urgency as stated by the referrer: routine\"]"}
+{"turn": 12, "speaker": "Extractor", "kind": "missing", "content": "L2 requested_action: NOT FOUND in the letter - held, never guessed"}
+{"turn": 13, "speaker": "Matcher", "kind": "hold", "content": "L2: no slot proposed - missing requested_action"}
+{"turn": 14, "speaker": "Human staff", "kind": "decision", "content": "L2: HOLD -> HELD_INCOMPLETE (specialty none, slot none) - the system books nothing itself"}
+{"turn": 15, "speaker": "Extractor", "kind": "field", "content": "L3 patient_ref = PT-003 [evidence: header - \"Patient ref: PT-003\"]"}
+{"turn": 16, "speaker": "Extractor", "kind": "field", "content": "L3 referrer = Dr C. Example, Example Practice [evidence: header - \"Referring clinician: Dr C. Example\"]"}
+{"turn": 17, "speaker": "Extractor", "kind": "field", "content": "L3 specialty_requested = orthopaedics [evidence: body-1 - \"Please see this patient in orthopaedics\"]"}
+{"turn": 18, "speaker": "Extractor", "kind": "field", "content": "L3 urgency_as_stated = routine [evidence: body-2 - \"Urgency as stated by the referrer: routine\"]"}
+{"turn": 19, "speaker": "Extractor", "kind": "field", "content": "L3 requested_action = outpatient appointment [evidence: body-2 - \"Requested action: outpatient appointment\"]"}
+{"turn": 20, "speaker": "Matcher", "kind": "proposal", "content": "L3: proposed orthopaedics at 2026-11-13 11:15 - awaiting human confirm"}
+{"turn": 21, "speaker": "Human staff", "kind": "decision", "content": "L3: CORRECT -> CORRECTED_AND_CONFIRMED (specialty sports medicine, slot 2026-11-14 09:00) - the system books nothing itself"}

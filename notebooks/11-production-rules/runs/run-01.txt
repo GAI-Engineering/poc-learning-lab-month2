@@ -1,0 +1,7 @@
+R1: turns=4 elapsed=2.50s tokens=1460 cost=0.876 -> SIGNAL
+R2: turns=2 elapsed=0.90s tokens=510 cost=0.306 -> SIGNAL
+R3: turns=6 elapsed=3.50s tokens=1960 cost=1.176 -> SIGNAL
+R4: turns=9 elapsed=5.40s tokens=3150 cost=1.890 -> CAP_TURNS
+R5: turns=4 elapsed=2.10s tokens=1130 cost=0.678 -> SIGNAL
+sessions=5 capped=['R4'] total_cost=4.926 units - every session logged, none shared an instance
+TERMINATION: SIGNAL (service run complete; each session ended by signal or by cap)

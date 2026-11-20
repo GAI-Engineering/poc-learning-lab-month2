@@ -1,0 +1,186 @@
+{
+ "claims": [
+  {
+   "claim": "visible redness increased since last photo",
+   "claim_id": "W01",
+   "correct": true,
+   "degraded": false,
+   "region": "left-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.95
+  },
+  {
+   "claim": "no visible change since last photo",
+   "claim_id": "W02",
+   "correct": true,
+   "degraded": false,
+   "region": "right-ankle",
+   "second_agrees": true,
+   "stated_confidence": 0.93
+  },
+  {
+   "claim": "dressing edge lifted on the lower side",
+   "claim_id": "W03",
+   "correct": true,
+   "degraded": false,
+   "region": "left-knee",
+   "second_agrees": true,
+   "stated_confidence": 0.92
+  },
+  {
+   "claim": "visible swelling increased since last photo",
+   "claim_id": "W04",
+   "correct": false,
+   "degraded": true,
+   "region": "abdomen",
+   "second_agrees": false,
+   "stated_confidence": 0.91
+  },
+  {
+   "claim": "wound edges closer than last photo",
+   "claim_id": "W05",
+   "correct": true,
+   "degraded": false,
+   "region": "right-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.9
+  },
+  {
+   "claim": "new visible spot beside the dressing",
+   "claim_id": "W06",
+   "correct": true,
+   "degraded": false,
+   "region": "left-ankle",
+   "second_agrees": true,
+   "stated_confidence": 0.89
+  },
+  {
+   "claim": "no visible change since last photo",
+   "claim_id": "W07",
+   "correct": false,
+   "degraded": false,
+   "region": "right-knee",
+   "second_agrees": false,
+   "stated_confidence": 0.87
+  },
+  {
+   "claim": "visible redness decreased since last photo",
+   "claim_id": "W08",
+   "correct": true,
+   "degraded": false,
+   "region": "left-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.86
+  },
+  {
+   "claim": "dressing fully intact",
+   "claim_id": "W09",
+   "correct": true,
+   "degraded": true,
+   "region": "abdomen",
+   "second_agrees": true,
+   "stated_confidence": 0.84
+  },
+  {
+   "claim": "visible change in colour since last photo",
+   "claim_id": "W10",
+   "correct": false,
+   "degraded": true,
+   "region": "right-ankle",
+   "second_agrees": false,
+   "stated_confidence": 0.82
+  },
+  {
+   "claim": "no visible change since last photo",
+   "claim_id": "W11",
+   "correct": true,
+   "degraded": false,
+   "region": "left-knee",
+   "second_agrees": true,
+   "stated_confidence": 0.8
+  },
+  {
+   "claim": "visible redness increased since last photo",
+   "claim_id": "W12",
+   "correct": false,
+   "degraded": false,
+   "region": "right-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.78
+  },
+  {
+   "claim": "dressing edge lifted on the upper side",
+   "claim_id": "W13",
+   "correct": true,
+   "degraded": false,
+   "region": "left-ankle",
+   "second_agrees": true,
+   "stated_confidence": 0.76
+  },
+  {
+   "claim": "no visible change since last photo",
+   "claim_id": "W14",
+   "correct": true,
+   "degraded": true,
+   "region": "abdomen",
+   "second_agrees": true,
+   "stated_confidence": 0.74
+  },
+  {
+   "claim": "visible swelling decreased since last photo",
+   "claim_id": "W15",
+   "correct": false,
+   "degraded": false,
+   "region": "right-knee",
+   "second_agrees": false,
+   "stated_confidence": 0.72
+  },
+  {
+   "claim": "new visible spot below the dressing",
+   "claim_id": "W16",
+   "correct": true,
+   "degraded": false,
+   "region": "left-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.7
+  },
+  {
+   "claim": "visible redness decreased since last photo",
+   "claim_id": "W17",
+   "correct": false,
+   "degraded": true,
+   "region": "right-ankle",
+   "second_agrees": true,
+   "stated_confidence": 0.68
+  },
+  {
+   "claim": "wound edges closer than last photo",
+   "claim_id": "W18",
+   "correct": true,
+   "degraded": false,
+   "region": "abdomen",
+   "second_agrees": true,
+   "stated_confidence": 0.64
+  },
+  {
+   "claim": "no visible change since last photo",
+   "claim_id": "W19",
+   "correct": false,
+   "degraded": true,
+   "region": "left-knee",
+   "second_agrees": true,
+   "stated_confidence": 0.58
+  },
+  {
+   "claim": "visible change in colour since last photo",
+   "claim_id": "W20",
+   "correct": false,
+   "degraded": false,
+   "region": "right-forearm",
+   "second_agrees": true,
+   "stated_confidence": 0.52
+  }
+ ],
+ "note": "Synthetic wound-care photo check-ins only. No real patient, photo or clinic is represented. correct is the labelled ground truth for the calibration exercise; stated_confidence is the seeing agent's scripted claim; degraded marks low light / blur named in the input; second_agrees records whether a differently-worded second reading agreed.",
+ "threshold_note": "A claim stands only if the input is not degraded AND the second reading agrees; otherwise it is escalated to a nurse. The agent flags; the nurse decides."
+}

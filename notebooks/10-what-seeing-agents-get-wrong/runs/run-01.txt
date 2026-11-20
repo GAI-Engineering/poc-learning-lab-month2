@@ -1,0 +1,8 @@
+claims=20 mean stated confidence=0.79 accuracy=0.60 gap=+0.19
+bucket 0.90-1.00: n=5 stated 0.92 vs accuracy 0.80
+bucket 0.80-0.89: n=6 stated 0.85 vs accuracy 0.67
+bucket 0.70-0.79: n=5 stated 0.74 vs accuracy 0.60
+bucket 0.50-0.69: n=4 stated 0.60 vs accuracy 0.25
+degraded inputs: n=6 accuracy=0.33 | clean inputs: n=14 accuracy=0.71
+escalated to a nurse=8 of 20 (degraded or second reading disagreed)
+TERMINATION: SIGNAL (calibration table complete; escalations handed to a nurse)
