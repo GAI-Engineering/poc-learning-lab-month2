@@ -9,13 +9,13 @@ A benefits navigator whose four stop conditions are designed before its first qu
 - Runnable build: `poc/` — run receipt: `runs/run-01.txt` + one transcript per session in `runs/` · Perturbation checks: `tests/test_perturbation.py` (lower the budget, watch the completed session cap)
 - Source pack: `sources/` (01-post · 02-poc-brief · 03-implementation · 04-run-evidence · 05-charts)
 - Data: `data/` · Charts: `charts/` (PNG in this folder; the chart also renders inside the executed notebook below). All data synthetic; demonstration outputs labelled ILLUSTRATIVE.
-- Study artifacts: NotebookLM notebook creation for this POC is part of the Day 3 batch — link recorded here when the notebook is verified. `study/` transfer follows the NotebookLM harvest. NotebookLM creation attempted again 2026-10-27 09:00 ET and BLOCKED: Google rejected the saved login for the NotebookLM account ('Wrong password') — no notebook was created; creation resumes once the founder updates the saved login.
-- Status: built and staged locally 2026-10-27 — awaiting Sam 4's sign for the Day 3 batch under the preview → sign → push gate; not yet pushed.
+- Study artifacts: no NotebookLM notebook and no `study/` folder for this POC yet; the link is recorded here when the notebook exists.
+- Status: INTERIM — built 2026-10-27; independent evaluation pending.
 
 **▸ GAI OBSERVE LLC · POC Learning Lab**
 
 ## Jupyter / Colab book
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GAI-Engineering/poc-learning-lab/blob/main/notebooks/08-termination-is-a-contract/08-termination-is-a-contract.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/GAI-Engineering/poc-learning-lab-month2/blob/main/notebooks/08-termination-is-a-contract/08-termination-is-a-contract.ipynb)
 
-Runnable Jupyter book for this POC: `08-termination-is-a-contract.ipynb` in this folder — self-contained, executed end-to-end locally with the recorded outputs in place (the Colab badge goes live when this batch is pushed after sign-off). Pipeline: NotebookLM notebook (knowledge + study materials) -> decks/video -> this Colab book, enriched from the NotebookLM harvest in the next stage.
+Runnable Jupyter book for this POC: `08-termination-is-a-contract.ipynb` in this folder — self-contained, executed end-to-end locally with the recorded outputs in place (the Colab badge opens this notebook from this repository). Pipeline: NotebookLM notebook (knowledge + study materials) -> decks/video -> this Colab book, enriched from the NotebookLM harvest in the next stage.
