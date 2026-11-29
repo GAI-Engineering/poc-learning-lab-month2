@@ -120,7 +120,32 @@ RUNNERS = {"signal-mismatch": run_signal_mismatch,
            "success-theatre": run_success_theatre}
 
 
+SCENARIO_FIELDS = {"signal-mismatch": ["max_turns", "expected_signal", "agent_signal_broken"],
+                   "context-overflow": ["planned_turns", "context_limit_turns", "fixed_summary_at_turn"],
+                   "infinite-loop": ["max_turns", "fixed_repeat_limit"],
+                   "executor-down": ["max_turns", "fixed_failure_limit"],
+                   "success-theatre": ["claimed_total", "rows"]}
+
+
+def check_scenarios(data):
+    """Name every missing field before the run starts (G8): an edited
+    scenarios file fails with a readable message, never a raw KeyError mid-run."""
+    missing = []
+    for n, cfg in enumerate(data.get("scenarios", [])):
+        name = cfg.get("scenario")
+        if name not in SCENARIO_FIELDS:
+            missing.append(f"scenarios[{n}].scenario (got {name!r}; expected one of {sorted(SCENARIO_FIELDS)})")
+            continue
+        missing += [f"scenarios[{n}] ({name}).{f}" for f in SCENARIO_FIELDS[name] if f not in cfg]
+        for k, row in enumerate(cfg.get("rows", [])):
+            if "amount" not in row:
+                missing.append(f"scenarios[{n}] ({name}).rows[{k}].amount")
+    if missing:
+        raise ValueError("scenarios.json is missing: " + ", ".join(missing))
+
+
 def run_all(data):
+    check_scenarios(data)
     transcripts, rows = {}, []
     for cfg in data["scenarios"]:
         name = cfg["scenario"]
