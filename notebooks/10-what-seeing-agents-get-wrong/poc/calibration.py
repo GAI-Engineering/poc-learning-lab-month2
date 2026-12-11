@@ -28,8 +28,21 @@ def bucket_of(conf):
             return label
     return "below-0.50"
 
+CLAIM_FIELDS = ["claim_id", "region", "stated_confidence", "correct", "degraded", "second_agrees"]
+
+def check_claims(data):
+    """Name every missing field before the run starts (G8): an edited
+    case file fails with a readable message, never a raw KeyError mid-run."""
+    if "claims" not in data:
+        raise ValueError("cases.json is missing: claims")
+    missing = [f"claims[{n}] ({c.get('claim_id', '?')}).{f}"
+               for n, c in enumerate(data["claims"]) for f in CLAIM_FIELDS if f not in c]
+    if missing:
+        raise ValueError("cases.json is missing: " + ", ".join(missing))
+
 def run_calibration(data):
     """Returns (transcript, claim_rows, bucket_rows, summary)."""
+    check_claims(data)
     t = TranscriptStore()
     rows = []
     for c in data["claims"]:

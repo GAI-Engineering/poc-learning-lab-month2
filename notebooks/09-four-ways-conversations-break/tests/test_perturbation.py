@@ -6,9 +6,12 @@ Run: python3 tests/test_perturbation.py  (exit 0 = all checks pass)
 1. Signal mismatch: changing the broken agent signal in a copy of the
    scenarios to the contracted phrase must make the broken run end on
    SIGNAL in 1 turn - the mismatch is computed, not asserted.
-2. Success theatre: correcting the claimed total to the true sum of
-   the rows must make the fixed run VERIFIED instead of
-   THEATRE_DETECTED - the check is against the data, not the script.
+2. Success theatre: the scripted wrong claim must be THEATRE_DETECTED
+   in the fixed run, and correcting the claimed total to the true sum of
+   the rows must make it VERIFIED - the check is against the data, not
+   the script.
+2b. G8: deleting a field from the scenarios must be named, not a raw
+   KeyError.
 3. Executor down: raising the broken run's cap must raise its turns -
    the retries really do run to the budget.
 """
@@ -37,6 +40,21 @@ _, turns2, term2, _ = fh.run_signal_mismatch(fixed_cfg, fixed=False)
 print("perturbed mismatch:", turns2, term2)
 if (turns2, term2) != (1, "SIGNAL"):
     fails.append("matching the signal does not end the run - the mismatch is not computed")
+
+_, _, term_base, _ = fh.run_success_theatre(by_name["success-theatre"], fixed=True)
+print("theatre with the scripted wrong claim:", term_base)
+if term_base != "THEATRE_DETECTED":
+    fails.append("the wrong claim is not caught - the external check does not fire")
+
+try:
+    cut = copy.deepcopy(data)
+    next(c for c in cut["scenarios"] if c["scenario"] == "success-theatre").pop("claimed_total")
+    fh.check_scenarios(cut)
+    fails.append("a deleted field is not named (G8)")
+except ValueError as e:
+    print("G8 named:", e)
+    if "claimed_total" not in str(e):
+        fails.append("G8 message does not name the missing field")
 
 theatre = copy.deepcopy(by_name["success-theatre"])
 true_total = round(sum(r["amount"] for r in theatre["rows"]), 2)

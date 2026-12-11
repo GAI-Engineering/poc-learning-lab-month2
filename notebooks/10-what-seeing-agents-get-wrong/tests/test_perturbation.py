@@ -3,6 +3,7 @@
 1. Flipping one claim's ground-truth label must move its bucket accuracy.
 2. Marking a standing claim degraded must escalate it to a nurse.
 3. Lowering a claim's stated confidence must move it to a lower bucket.
+4. G8: deleting a field from a claim must be named, not a raw KeyError.
 """
 import copy, sys
 from pathlib import Path
@@ -41,6 +42,14 @@ b3 = {r["claim_id"]: r["bucket"] for r in rows3}
 print("W01 lowered-confidence bucket:", b3.get("W01"))
 if b3.get("W01") != "0.50-0.69":
     fails.append("lowering stated confidence does not move the claim's bucket")
+cut = copy.deepcopy(data); cut["claims"][0].pop("degraded")
+try:
+    calibration.check_claims(cut)
+    fails.append("a deleted field is not named (G8)")
+except ValueError as e:
+    print("G8 named:", e)
+    if "degraded" not in str(e):
+        fails.append("G8 message does not name the missing field")
 if fails:
     print("FAIL:", *fails, sep="\n  "); sys.exit(1)
-print("PASS: label flip moves accuracy; degraded escalates; confidence moves bucket")
+print("PASS: label flip moves accuracy; degraded escalates; confidence moves bucket; a missing field is named")
