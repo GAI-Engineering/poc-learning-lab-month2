@@ -59,7 +59,21 @@ print("visual-only after logging E6:", s_logged["visual_only"])
 if s_logged["visual_only"] != []:
     fails.append("the log cross-check is not computed from the scene + log data")
 
+# 4. G8 guard: deleting a learner-editable field names the field, not a raw KeyError.
+broken = copy.deepcopy(scene)
+del broken["items"][2]["appeal_confidence"]
+try:
+    layers.run_layers(broken)
+    fails.append("a scene with a deleted field ran without complaint")
+except ValueError as e:
+    print("deleted field ->", e)
+    if "appeal_confidence" not in str(e):
+        fails.append("the missing-field message does not name the field")
+except KeyError:
+    fails.append("a deleted field still raises a raw KeyError (G8)")
+
 if fails:
     print("FAIL:", *fails, sep="\n  ")
     sys.exit(1)
-print("PASS: appeal perturbation escalates; item count computed; log cross-check computed")
+print("PASS: appeal perturbation escalates; item count computed; log cross-check computed; "
+      "missing fields named")

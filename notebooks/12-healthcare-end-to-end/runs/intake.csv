@@ -1,0 +1,4 @@
+letter,fields_required,fields_found,missing,proposed_specialty,proposed_slot,human_decision,final_specialty,final_slot,final_status
+L1,5,5,,dermatology,2026-11-10 09:30,CONFIRM,dermatology,2026-11-10 09:30,CONFIRMED_FOR_BOOKING
+L2,5,4,requested_action,,,HOLD,,,HELD_INCOMPLETE
+L3,5,5,,orthopaedics,2026-11-13 11:15,CORRECT,sports medicine,2026-11-14 09:00,CORRECTED_AND_CONFIRMED

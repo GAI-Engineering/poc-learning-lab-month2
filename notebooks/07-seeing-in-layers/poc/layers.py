@@ -26,10 +26,27 @@ def load_scene(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+SCENE_FIELDS = ("threshold", "items", "log_entries")
+ITEM_FIELDS = ("item_id", "label", "shelf", "item_class", "conf_semantic",
+               "conf_instance", "appeal_confidence", "relations")
+
+
+def check_scene(scene):
+    """Name every missing field before the run starts (G8): an edited
+    scene fails with a readable message, never a raw KeyError mid-run."""
+    missing = [f for f in SCENE_FIELDS if f not in scene]
+    for n, it in enumerate(scene.get("items", [])):
+        missing += [f"items[{n}] ({it.get('item_id', '?')}).{f}"
+                    for f in ITEM_FIELDS if f not in it]
+    if missing:
+        raise ValueError("scene is missing required field(s): " + ", ".join(missing))
+
+
 def run_layers(scene):
     """Run the three layers plus the appeal pass over `scene`.
     Returns (transcript, rows, summary): one inventory row per item,
     computed from the scene data - nothing typed in after the fact."""
+    check_scene(scene)
     t = TranscriptStore()
     threshold = scene["threshold"]
     items = scene["items"]

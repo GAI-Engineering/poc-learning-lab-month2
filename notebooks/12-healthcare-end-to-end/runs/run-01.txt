@@ -1,0 +1,5 @@
+L1: fields 5/5 missing=none -> CONFIRMED_FOR_BOOKING (dermatology, 2026-11-10 09:30)
+L2: fields 4/5 missing=requested_action -> HELD_INCOMPLETE (no specialty, no slot)
+L3: fields 5/5 missing=none -> CORRECTED_AND_CONFIRMED (sports medicine, 2026-11-14 09:00)
+letters=3 confirmed_or_corrected=2 held=1
+TERMINATION: SIGNAL (intake complete; every letter confirmed, corrected or held by a human)

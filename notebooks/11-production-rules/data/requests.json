@@ -1,0 +1,128 @@
+{
+ "max_turns": 9,
+ "note": "Synthetic requests only. Durations and token counts are scripted per attempt so the session log is reproducible; in a live service these columns carry measured values. The cap is the budget circuit breaker.",
+ "price_per_1k_tokens": 0.6,
+ "requests": [
+  {
+   "attempts": [
+    {
+     "detail": "assumed column 'cat' - executor returned the real error",
+     "duration_s": 1.4,
+     "outcome": "ERROR",
+     "tokens": 820,
+     "turns": 2
+    },
+    {
+     "detail": "corrected column; result returned",
+     "duration_s": 1.1,
+     "outcome": "SUCCESS",
+     "tokens": 640,
+     "turns": 2
+    }
+   ],
+   "question": "total spend by category in the synthetic export",
+   "request_id": "R1"
+  },
+  {
+   "attempts": [
+    {
+     "detail": "answered on the first attempt",
+     "duration_s": 0.9,
+     "outcome": "SUCCESS",
+     "tokens": 510,
+     "turns": 2
+    }
+   ],
+   "question": "count of rows by month in the synthetic export",
+   "request_id": "R2"
+  },
+  {
+   "attempts": [
+    {
+     "detail": "assumed column 'amt' - executor returned the real error",
+     "duration_s": 1.3,
+     "outcome": "ERROR",
+     "tokens": 790,
+     "turns": 2
+    },
+    {
+     "detail": "wrong category name - empty result returned as a message",
+     "duration_s": 1.0,
+     "outcome": "EMPTY",
+     "tokens": 560,
+     "turns": 2
+    },
+    {
+     "detail": "corrected; result returned",
+     "duration_s": 1.2,
+     "outcome": "SUCCESS",
+     "tokens": 610,
+     "turns": 2
+    }
+   ],
+   "question": "largest single charge in the synthetic export",
+   "request_id": "R3"
+  },
+  {
+   "attempts": [
+    {
+     "detail": "missing date column",
+     "duration_s": 1.2,
+     "outcome": "ERROR",
+     "tokens": 700,
+     "turns": 2
+    },
+    {
+     "detail": "retry with a renamed guess - same error",
+     "duration_s": 1.2,
+     "outcome": "ERROR",
+     "tokens": 700,
+     "turns": 2
+    },
+    {
+     "detail": "retry - same error",
+     "duration_s": 1.2,
+     "outcome": "ERROR",
+     "tokens": 700,
+     "turns": 2
+    },
+    {
+     "detail": "retry - same error",
+     "duration_s": 1.2,
+     "outcome": "ERROR",
+     "tokens": 700,
+     "turns": 2
+    },
+    {
+     "detail": "retry - same error",
+     "duration_s": 1.2,
+     "outcome": "ERROR",
+     "tokens": 700,
+     "turns": 2
+    }
+   ],
+   "question": "spend trend the export cannot answer (no date column in this cut)",
+   "request_id": "R4"
+  },
+  {
+   "attempts": [
+    {
+     "detail": "first category guess matched nothing",
+     "duration_s": 1.0,
+     "outcome": "EMPTY",
+     "tokens": 540,
+     "turns": 2
+    },
+    {
+     "detail": "second attempt found the recurring charge",
+     "duration_s": 1.1,
+     "outcome": "SUCCESS",
+     "tokens": 590,
+     "turns": 2
+    }
+   ],
+   "question": "unused recurring charges in the synthetic export",
+   "request_id": "R5"
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "letters": [
+  {
+   "corrected_specialty": null,
+   "fields": {
+    "patient_ref": {
+     "quote": "Patient ref: PT-001",
+     "region": "header",
+     "value": "PT-001"
+    },
+    "referrer": {
+     "quote": "Referring clinician: Dr A. Example",
+     "region": "header",
+     "value": "Dr A. Example, Example Practice"
+    },
+    "requested_action": {
+     "quote": "Requested action: outpatient appointment",
+     "region": "body-2",
+     "value": "outpatient appointment"
+    },
+    "specialty_requested": {
+     "quote": "Please see this patient in dermatology",
+     "region": "body-1",
+     "value": "dermatology"
+    },
+    "urgency_as_stated": {
+     "quote": "Urgency as stated by the referrer: routine",
+     "region": "body-1",
+     "value": "routine"
+    }
+   },
+   "human_decision": "CONFIRM",
+   "letter_id": "L1"
+  },
+  {
+   "corrected_specialty": null,
+   "fields": {
+    "patient_ref": {
+     "quote": "Patient ref: PT-002",
+     "region": "header",
+     "value": "PT-002"
+    },
+    "referrer": {
+     "quote": "Referring clinician: Dr B. Example",
+     "region": "header",
+     "value": "Dr B. Example, Example Practice"
+    },
+    "requested_action": null,
+    "specialty_requested": {
+     "quote": "Please see this patient in cardiology",
+     "region": "body-1",
+     "value": "cardiology"
+    },
+    "urgency_as_stated": {
+     "quote": "Urgency as stated by the referrer: routine",
+     "region": "body-1",
+     "value": "routine"
+    }
+   },
+   "human_decision": "HOLD",
+   "letter_id": "L2"
+  },
+  {
+   "corrected_specialty": "sports medicine",
+   "fields": {
+    "patient_ref": {
+     "quote": "Patient ref: PT-003",
+     "region": "header",
+     "value": "PT-003"
+    },
+    "referrer": {
+     "quote": "Referring clinician: Dr C. Example",
+     "region": "header",
+     "value": "Dr C. Example, Example Practice"
+    },
+    "requested_action": {
+     "quote": "Requested action: outpatient appointment",
+     "region": "body-2",
+     "value": "outpatient appointment"
+    },
+    "specialty_requested": {
+     "quote": "Please see this patient in orthopaedics",
+     "region": "body-1",
+     "value": "orthopaedics"
+    },
+    "urgency_as_stated": {
+     "quote": "Urgency as stated by the referrer: routine",
+     "region": "body-2",
+     "value": "routine"
+    }
+   },
+   "human_decision": "CORRECT",
+   "letter_id": "L3"
+  }
+ ],
+ "note": "Synthetic referral letters only. No real patient, clinician or clinic is represented; patient references are synthetic codes. The system extracts and prepares - it makes no diagnosis, no triage decision and no record change.",
+ "required_fields": [
+  "patient_ref",
+  "referrer",
+  "specialty_requested",
+  "urgency_as_stated",
+  "requested_action"
+ ],
+ "slots": {
+  "cardiology": [
+   "2026-11-11 10:00"
+  ],
+  "dermatology": [
+   "2026-11-10 09:30",
+   "2026-11-12 14:00"
+  ],
+  "orthopaedics": [
+   "2026-11-13 11:15"
+  ],
+  "sports medicine": [
+   "2026-11-14 09:00"
+  ]
+ }
+}
