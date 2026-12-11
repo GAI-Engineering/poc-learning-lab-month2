@@ -1,45 +1,49 @@
 # POC Learning Lab — Month 2 (POCs 07–12)
 
-> **MONTH 2 — PRIVATE WORKING REPO — NOT FOR DISTRIBUTION.**
-> This repository is private. Nothing in it moves to the public
-> `poc-learning-lab` repository or any public surface until all six
-> Month 2 POCs (07–12) are finalised **and** the founder directs
-> publication. Do not share links, copies, or screenshots outside the
-> GAI Observe team.
-
-A working lab from **GAI Observe LLC**: the second month of proof-of-concept
+A learning lab from **GAI Observe LLC**: the second month of proof-of-concept
 builds for multi-agent systems that perceive the world and coordinate in
-conversation. Month 1 (POCs 01–06) is public at
-`github.com/GAI-Engineering/poc-learning-lab` (released 2026-10-30).
+conversation. Month 1 (POCs 01–06) is at
+[`GAI-Engineering/poc-learning-lab`](https://github.com/GAI-Engineering/poc-learning-lab)
+(released 2026-10-30).
 
 Each POC follows the Month 1 pattern: a runnable reference build with its
-recorded runs, documented as a study notebook with its sources, data, charts
-and learning evidence, labelled **INTERIM** until it passes independent
-evaluation (Sam 4) and the promotion schedule in the Month 2 build plan.
+recorded runs, documented as a study notebook with its sources, data and
+charts. Every POC here is **INTERIM**: a scripted demonstration on synthetic
+data, labelled ILLUSTRATIVE, until it passes independent evaluation.
+
+**Disclosure:** the notebooks, posts and study text in this lab were produced
+with AI assistance, working from the recorded run evidence in each folder;
+every figure is checked against that evidence before release.
 
 ## The notebooks
 
 | # | Notebook | The idea to steal | Status |
 |---|----------|-------------------|--------|
-| 07 | Seeing in Layers | Perception Is an Appeals Court | INTERIM — migrated from Day 3 staging 2026-11-02; evaluation pending |
-| 08 | Termination Is a Contract | Every Conversation Is a Loan | INTERIM — migrated from Day 3 staging 2026-11-02; evaluation pending |
-| 09 | Four Ways Conversations Break | Success Theatre | INTERIM — migrated from Day 3 staging 2026-11-02; evaluation pending |
-| 10 | What Seeing Agents Get Wrong | Confidence Is a Claim, Not a Feeling | INTERIM — built internally 2026-11-01; migration pending |
-| 11 | Production Rules for Talking Systems | Production Is Promise-Keeping | INTERIM — built internally 2026-11-01; migration pending |
-| 12 | Sector Build: Healthcare, End to End | The Human Is Not the Fallback | INTERIM — built internally 2026-11-01; migration pending |
+| 07 | Seeing in Layers | Perception Is an Appeals Court | INTERIM — built 2026-10-27; evaluation pending |
+| 08 | Termination Is a Contract | Every Conversation Is a Loan | INTERIM — built 2026-10-27; evaluation pending |
+| 09 | Four Ways Conversations Break | Success Theatre | INTERIM — built 2026-10-27; evaluation pending |
+| 10 | What Seeing Agents Get Wrong | Confidence Is a Claim, Not a Feeling | INTERIM — built 2026-11-01; evaluation pending |
+| 11 | Production Rules for Talking Systems | Production Is Promise-Keeping | INTERIM — built 2026-11-01; evaluation pending |
+| 12 | Sector Build: Healthcare, End to End | The Human Is Not the Fallback | INTERIM — built 2026-11-01; evaluation pending |
 
-## Rules that bind this repo
+## How to use this lab
 
-- GAI Observe originals only. Synthetic data only.
-- No JHU / Great Learning label anywhere in this repository.
-- Data and charts are labelled **MEASURED** (from runs executed and
-  recorded) or **ILLUSTRATIVE** (worked examples that teach the pattern).
-  They are never blended.
-- Every notebook carries INTERIM labelling on every surface until its
-  evaluation and promotion gates pass.
+- Each folder under `notebooks/` is self-contained: a README summary, the
+  runnable build (`poc/`), its recorded runs (`runs/`), perturbation tests
+  (`tests/`), the source pack, the data and the charts.
+- Run a POC from the repository root, for example
+  `python notebooks/07-seeing-in-layers/poc/layers.py`, and compare what it
+  prints with `runs/run-01.txt`. Run its checks with
+  `python notebooks/07-seeing-in-layers/tests/test_perturbation.py`.
+- Open a notebook in Colab with the badge in its README, or run it locally
+  after `pip install -r requirements.txt`.
+- Data and charts are labelled **MEASURED** (from runs executed and recorded)
+  or **ILLUSTRATIVE** (worked examples that teach the pattern). They are
+  never blended. All data is synthetic.
+- Corrections are welcome: open an Issue on this repo. Evidence wins
+  arguments here.
 
 ## License
 
 Code: MIT. Written and visual content: CC BY 4.0. See `LICENSE` and
-`LICENSE-CONTENT.md`. These licences take effect for this material when —
-and only when — the founder directs its move to the public repository.
+`LICENSE-CONTENT.md`.
