@@ -35,6 +35,9 @@ every figure is checked against that evidence before release.
   `python notebooks/07-seeing-in-layers/poc/layers.py`, and compare what it
   prints with `runs/run-01.txt`. Run its checks with
   `python notebooks/07-seeing-in-layers/tests/test_perturbation.py`.
+- Each POC's mode and dates are in [`ROADMAP.md`](ROADMAP.md); the
+  execution flows are in
+  [`diagrams/TECHNICAL-FLOWS.md`](diagrams/TECHNICAL-FLOWS.md).
 - Open a notebook in Colab with the badge in its README, or run it locally
   after `pip install -r requirements.txt`.
 - Data and charts are labelled **MEASURED** (from runs executed and recorded)
